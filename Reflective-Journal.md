@@ -8,3 +8,9 @@ The team emphasized the importance of journaling and capturing the step by step 
 19: Similar to 18 however I decided to complete the Reflective tasks from Keysha.  We went over the mindfulness RAIN method.  It hit home with me, along with the Saboteurs video.  I recognize that I can drive myself pretty hard or that I "need" to stay pretty busy isn't very healthy.  Recognizing that I can drive myself in that way can burn me out and I need to emphasize with myself the importance of self-care.  The RAIN method is a good tool to observe yourself and identify why you feel the way you do in the moment.  Allow that feeling to be there and investigate why.  Then allow yourself to give yourself the nourishment you need in that moment.  I recognize that I am fearful of not learning as much as I need to and that I won't have a job at the end of this.  I can't let that fear discourage me from enjoying some "Me" moments.  It is important for me to carve and allow myself the time to decompress.
 
 20:  We worked with Keysha on our E-Portfolios.  I started my GitHub and OneNote.  There will be more that I need to do to better format and incorporate the other facets of what we are going over.  
+
+21: We started the day with Keysha going over Metacognition (Thinking about thinking).  We discussed how to be mindful and methods to assess ourself and our reactions to scenarios.  We discussed methods of how to incorporate that into the workforce and "hacks" to ensure we don't burn out.
+
+
+
+
