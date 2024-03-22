@@ -11,6 +11,8 @@ The team emphasized the importance of journaling and capturing the step by step 
 
 21: We started the day with Keysha going over Metacognition (Thinking about thinking).  We discussed how to be mindful and methods to assess ourself and our reactions to scenarios.  We discussed methods of how to incorporate that into the workforce and "hacks" to ensure we don't burn out.
 
+22: We discussed our week's journey and what we accomplished.  We spent the day looking back and looking in.  It was pleasant listening into other's journey and practicing mindfulness.  We broke early to take care of admin and recharge our cyber batteries.
+
 
 
 
