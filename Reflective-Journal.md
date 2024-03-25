@@ -13,6 +13,10 @@ The team emphasized the importance of journaling and capturing the step by step 
 
 22: We discussed our week's journey and what we accomplished.  We spent the day looking back and looking in.  It was pleasant listening into other's journey and practicing mindfulness.  We broke early to take care of admin and recharge our cyber batteries.
 
+# Week 3 | 25-30 March
 
+25:  We broke out to continue CTF.  We are discussing about going over difficult problems as a group.  I broke into Pico Gym to go over the past tasks and follow up with other's documentation processes.  I later had phone calls with Navy Recruiters.
+
+26: 
 
 
