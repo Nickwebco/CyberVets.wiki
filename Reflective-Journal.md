@@ -17,6 +17,13 @@ The team emphasized the importance of journaling and capturing the step by step 
 
 25:  We broke out to continue CTF.  We are discussing about going over difficult problems as a group.  I broke into Pico Gym to go over the past tasks and follow up with other's documentation processes.  I later had phone calls with Navy Recruiters.
 
-26: 
+26: Daily wrap up blog posts concerning what you learned, what questions you still have, what went wrong, what went right, and generally, the summary of the day. Start a New post below, add a title (optional), choose your cohort numbers, write your post, and choose the date. When complete, save.
+
+27: 
+
+
+
+
+
 
 
